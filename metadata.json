@@ -1,0 +1,7 @@
+{
+  "name": "final for oic sir",
+  "description": "A professional-grade audio and video transcription tool powered by Gemini API, featuring large file handling, silence detection, and Google AI Studio aesthetics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
